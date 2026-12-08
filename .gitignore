@@ -1,0 +1,41 @@
+# Node and Firebase local development artifacts
+node_modules/
+.firebase/
+.firebase-cli-config/
+firebase-export/
+emulator-data/
+firebase-debug.log*
+firestore-debug.log*
+ui-debug.log*
+
+# Local environment variables (a safe example template may be committed)
+.env
+.env.*
+!.env.example
+
+# Firebase Admin SDK/service-account credentials and private keys
+*serviceAccount*.json
+*service-account*.json
+*service_account*.json
+*firebase-adminsdk*.json
+*adminsdk*credential*.json
+*credential*.json
+*.pem
+*.p12
+*.pfx
+*.key
+
+# Common extensionless SSH private-key filenames
+id_rsa
+id_rsa_*
+id_ed25519
+id_ed25519_*
+id_ecdsa
+id_ecdsa_*
+id_ecdsa_sk*
+id_dsa
+id_dsa_*
+id_xmss
+id_xmss_*
+identity
+identity_*
