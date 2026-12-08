@@ -865,7 +865,7 @@ function vLogin(){
   const formId = authMode === 'register' ? 'rf' : 'lf';
   return `<div class="login">
   <section class="lbrand">
-    <div class="logo"><span class="mark"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6"/></svg></span>Smart Library</div>
+    <div class="logo"><span class="mark"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6"/></svg></span>LibraTech</div>
     <div><h1>Borrow smarter.<br><em>Study</em> better.</h1><p>Reserve books, book a seat at a four-seat study table, and keep your booker credit healthy. One place for members and library moderators.</p></div>
     <svg class="plus" viewBox="0 0 340 340" aria-hidden="true">
       <rect x="125" y="125" width="90" height="90" rx="20" fill="#232A63"/>
@@ -964,7 +964,7 @@ const NAV = {
 function shell(page, r){
   const acc = member(session.id) || {name:session.name || 'Library member'}, nav = NAV[session.role];
   return `<div class="shell"><aside class="side">
-    <div class="logo"><span class="mark"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6"/></svg></span>Smart Library</div>
+    <div class="logo"><span class="mark"><svg viewBox="0 0 24 24"><path d="M4 19.5V5a2 2 0 0 1 2-2h12v16H6a2 2 0 0 0-2 2z"/><path d="M8 7h6"/></svg></span>LibraTech</div>
     <nav class="nav" aria-label="Main"><div class="lab">${session.role==='student'?'Member':'Moderator'}</div>${nav.map(n=>`<a class="${n[0]===r?'on':''}" href="#/${n[0]}" ${n[0]===r?'aria-current="page"':''}>${svg(n[2])}${n[1]}</a>`).join('')}</nav>
     <div class="who"><span class="av">${esc(acc.name[0])}</span><div><b>${esc(acc.name)}</b><small>${session.role==='student'?'Student':'Moderator'}</small></div><button data-a="signout" aria-label="Sign out" title="Sign out">${svg('out')}</button></div>
   </aside><main class="main"><header class="ph"><div><h1>${page.title}</h1><p>${page.sub}</p></div>${page.actions||''}</header>${page.html}</main></div>`;
